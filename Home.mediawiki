@@ -1,19 +1,19 @@
-Welcome to the TGbotPHP wiki!
+<h1>Welcome to the TGbotPHP wiki!</h1>
 
 
 
-class- `botTG` (on the construct)
+<h3>class- `botTG` (on the construct)</h3>
          required arguments: > token -> the bot token
                              > updates -> bot updates
                              > debug   -> if debug mode is active
-forward_message - this method forward a message
+<h3>forward_message - this method forward a message</h3>
         required arguments: > chat id -> chat id to send the message
                              > message_id -> message id of the message
                              > another_chat_id   -> chat id to extract the message
-forward_message_from_reply - this method forward a message
+<h3>forward_message_from_reply - this method forward a message</h3>
         required arguments: > chat id -> chat id to send the message
                              > FromBot -> default(false)
-simple_callback_response - this method handle callback query inputs
+<h3>simple_callback_response - this method handle callback query inputs</h3>
         required arguments: > input-> callback query data
                              > output -> it can be an associative php array* with values:
                                                  "text"(optional->default 'no text'), "keyboard"(optional->default null),
@@ -21,7 +21,7 @@ simple_callback_response - this method handle callback query inputs
                                                                but at least one argument is required. 
                                           or output can be a simple STRING. not array, you can pass simple string, it will be worth as an array
                                                    with value "text"(optional->default 'no text') with that string set
-command_simple - this method handle text_message inputs
+<h3>command_simple - this method handle text_message inputs</h3>
         required arguments: > input-> text message input to handle
                              > output -> it can be an associative php array* with values:
                                                  "text"(optional->default 'no text'), "keyboard"(optional->default null),
@@ -30,14 +30,14 @@ command_simple - this method handle text_message inputs
                                           or output can be a simple STRING. not array, you can pass simple string, it will be worth as an array
                                                    with value "text"(optional->default 'no text') with that string set
 
-get_chat_id - return chat id of user, for a callbackquery or message
+<h3>get_chat_id - return chat id of user, for a callbackquery or message</h3>
 
-check_text_message - check a text message, return true if the message is equal to input
+<h3>check_text_message - check a text message, return true if the message is equal to input</h3>
         required arguments: > input-> text message to check
 
-check_callbackquery_data - check a callbackquery data, return true if the data is equal to input
+<h3>check_callbackquery_data - check a callbackquery data, return true if the data is equal to input</h3>
         required arguments: > input-> data to check
-send_message - send a message to a chat id
+<h3>send_message - send a message to a chat id</h3>
         required arguments: > chat id-> chat id where you want to send the message
                              > output -> it can be an associative php array* with values:
                                                  "text"(optional->default 'no text'), "keyboard"(optional->default null),
@@ -45,21 +45,20 @@ send_message - send a message to a chat id
                                                                but at least one argument is required. 
                                           or output can be a simple STRING. not array, you can pass simple string, it will be worth as an array
                                                    with value "text"(optional->default 'no text') with that string set
-build_keyboard_of_links -return a inline keyboard with links
-        required arguments: > associativearrayoflinks-> it must be an 
-                           associative php array*
+<h3>build_keyboard_of_links -return a inline keyboard with links</h3>
+        required arguments: > associativearrayoflinks-> it must be an associative php array*
                                              of "text of button" and "link of button" 
                                                           Example of a valid array: ["site"=>"https://www.mysite.it"] 
-build_keyboard_of_inline -return a inline keyboard of inline buttons
+<h3>build_keyboard_of_inline -return a inline keyboard of inline buttons</h3>
         required arguments: > associativearrayofinline-> it must be an 
-                                 [associative php array](https://www.php.net/manual/en/language.types.array.php) 
+                                 associative php array*
                                                 of "text of button" and "callback data of button" 
                                                           Example of a valid array: ["button"=>"data"] 
 
-merge_keyboards - merge two keyboards (the first is moved to up)
+<h3>merge_keyboards - merge two keyboards (the first is moved to up)</h3>
         required arguments: > keyboard1->first keyboard
                             > keyboard2 -> second keyboard
-merge_multiple_keyboards - merge an array of keyboards (the buttons are above in order from which argument you pass first)
+<h3>merge_multiple_keyboards - merge an array of keyboards (the buttons are above in order from which argument you pass first)</h3>
         required arguments: > keyboards->array of keyboards
 
-[[associative php array|https://www.php.net/manual/en/language.types.array.php]]
+[[associative php array|https://www.php.net/manual/en/language.types.array.php]
