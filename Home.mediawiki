@@ -61,4 +61,4 @@
 <h3>merge_multiple_keyboards - merge an array of keyboards (the buttons are above in order from which argument you pass first)</h3>
         required arguments: > keyboards->array of keyboards
 
-[[associative php array|https://www.php.net/manual/en/language.types.array.php]
+[[associative php array|https://www.php.net/manual/en/language.types.array.php]]
