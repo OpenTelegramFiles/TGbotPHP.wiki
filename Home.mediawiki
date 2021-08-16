@@ -31,6 +31,8 @@
                                                    with value "text"(optional->default 'no text') with that string set
 
 <h3>get_chat_id - return chat id of user, for a callbackquery or message</h3>
+<h3>get_message_id - returns the message id</h3>
+<h3>is_private - returns a (boolean-> true : if the chat is private) </h3>
 
 <h3>check_text_message - check a text message, return true if the message is equal to input</h3>
         required arguments: > input-> text message to check
