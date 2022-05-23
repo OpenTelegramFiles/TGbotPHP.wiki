@@ -62,5 +62,6 @@
                             > keyboard2 -> second keyboard
 <h3>merge_multiple_keyboards - merge an array of keyboards (the buttons are above in order from which argument you pass first)</h3>
         required arguments: > keyboards->array of keyboards
-
+<h3>checkIp - check Telegram Ip (returns True or False)</h3>
+        required arguments: > ip (the external/remote address ip)
 * = [[associative php array|https://www.php.net/manual/en/language.types.array.php]]
